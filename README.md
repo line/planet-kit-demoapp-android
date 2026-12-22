@@ -87,7 +87,7 @@ In LINE Planet Call, each call is limited to a duration of five minutes. After f
 
 ## Issues and inquiries
 
-Please file any issues or inquiries you have to our representative or [dl\_planet\_help@linecorp.com](mailto:dl_planet_help@linecorp.com). 
+Please file any issues or inquiries you have to our representative or [ml-planet-contact@linecorp.com](mailto:ml-planet-contact@linecorp.com).
 Your opinions are always welcome.
 
 ## FAQ
